@@ -8,13 +8,6 @@ void count_zeros() {
     (void)zeros;
 }
 
-void integer_power() {
-    int base = 2, exp = 8;
-    int power = 1;
-    for (int i = 0; i < exp; ++i) power *= base;
-    (void)power;
-}
-
 void count_spaces() {
     std::string text = "a b  c   d";
     int spaces = 0;
@@ -34,17 +27,16 @@ void divisor_count() {
 }
 
 extern "C" int lunar_vale();
-extern "C" void amber_ember();
+extern "C" void silver_vale();
 extern "C" void cedar_delta();
-extern "C" void still_boulder();
+extern "C" void cedar_canyon();
 
 int main() {
     count_zeros();
-    integer_power();
     count_spaces();
     divisor_count();
-    amber_ember();
+    silver_vale();
     cedar_delta();
-    still_boulder();
+    cedar_canyon();
     return lunar_vale();
 }

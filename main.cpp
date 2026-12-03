@@ -26,17 +26,35 @@ void divisor_count() {
     (void)count;
 }
 
+void integer_power() {
+    int base = 2, exp = 8;
+    int power = 1;
+    for (int i = 0; i < exp; ++i) power *= base;
+    (void)power;
+}
+
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
 extern "C" int lunar_vale();
-extern "C" void silver_vale();
-extern "C" void cedar_delta();
-extern "C" void cedar_canyon();
+extern "C" void ivory_marble();
+extern "C" void sable_lantern();
+extern "C" void sable_prism();
 
 int main() {
     count_zeros();
     count_spaces();
     divisor_count();
-    silver_vale();
-    cedar_delta();
-    cedar_canyon();
+    integer_power();
+    swap_values();
+    ivory_marble();
+    sable_lantern();
+    sable_prism();
     return lunar_vale();
 }
